@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SAIH - Student AI Helper</string>
+    <string name="app_subtitle">BUBT Smart Notice &amp; Assistant</string>
+
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_notices">Notices</string>
+    <string name="nav_ai_helper">AI Helper</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="title_dashboard">BUBT Notice Dashboard</string>
+    <string name="title_all_notices">BUBT Notice Board</string>
+    <string name="title_notice_details">Notice Details</string>
+    <string name="title_settings">Settings &amp; Preferences</string>
+
+    <string name="recent_notices">Recent BUBT Notices</string>
+    <string name="view_all_notices">View All Notices</string>
+    <string name="open_original_notice">Open Original BUBT Notice</string>
+    <string name="refresh_notices">Check New Notices</string>
+
+    <string name="importance_high">HIGH</string>
+    <string name="importance_medium">MEDIUM</string>
+    <string name="importance_low">LOW</string>
+
+    <string name="deadline_label">⏰ Deadline:</string>
+    <string name="published_date_label">Published:</string>
+    <string name="category_label">Category:</string>
+
+    <string name="ai_summary_title">🤖 AI Summary</string>
+    <string name="target_students_title">👥 Target Students</string>
+    <string name="required_action_title">📋 Required Action</string>
+    <string name="original_content_title">📄 Original Notice Content</string>
+
+    <string name="coming_soon">Coming Soon</string>
+    <string name="coming_soon_desc">This feature will be available in Phase 2. Phase 1 focuses exclusively on BUBT Smart Notice &amp; Deadline Notification System.</string>
+
+    <string name="test_mode">Developer Test Mode</string>
+    <string name="test_mode_desc">Simulate new notices, AI rate limits, deadlines, and offline mode.</string>
+
+    <string name="no_notices_found">No notices found locally. Tap refresh to check BUBT website.</string>
+    <string name="offline_warning">Internet connection is unavailable. Displaying previously saved notices.</string>
+    <string name="checking_bubt_website">Checking BUBT website for new notices...</string>
+
+    <string name="pref_notifications">Enable Push Notifications</string>
+    <string name="pref_ai_summary">Enable AI Summarization</string>
+    <string name="pref_check_interval">Notice Check Interval</string>
+    <string name="pref_api_key">Gemini AI API Key (Optional)</string>
+
+    <string name="attachment_available">📎 Notice attachment (PDF / Document) available</string>
+</resources>
